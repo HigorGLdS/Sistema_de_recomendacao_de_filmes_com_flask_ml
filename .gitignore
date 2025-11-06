@@ -1,0 +1,54 @@
+=== Python / Flask ===
+
+pycache/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.db
+*.sqlite3
+
+=== Ambientes virtuais ===
+
+.env
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+=== Arquivos de configuração locais ===
+
+instance/
+*.log
+*.env
+*.ini
+
+=== Cache e build ===
+
+*.egg-info/
+dist/
+build/
+.eggs/
+.cache/
+pytest_cache/
+.coverage
+
+=== IDEs e editores ===
+
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+=== Dados e modelos treinados ===
+
+/model/.pkl
+/data/.csv
+
+=== Sistema ===
+
+.DS_Store
+Thumbs.db
+desktop.ini
